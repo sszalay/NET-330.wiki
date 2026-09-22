@@ -1,5 +1,15 @@
 ## Commands:
 
+Key commands to always remember for CLI:
+
+```
+enable
+configure
+no shutdown
+interface x
+ip address x.x.x.x x.x.x.x (ip & subnet mask)
+```
+
 The first command lets you configure multiple ports at a time.
 The second defines VLANs for ports in a range
 
