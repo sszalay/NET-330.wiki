@@ -1,6 +1,6 @@
 ## Commands:
 
-Key commands to always remember for CLI:
+Key commands to always remember for the CLI:
 
 ```
 enable
