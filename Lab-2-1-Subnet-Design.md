@@ -29,4 +29,5 @@ of the VLANs that you configured.
 (config)ip routing 
 (config)interface vlan 100
 (config-if)ip address 10.25.100.1 255.255.255.0 
+(config-if) no shutdown
 ```
