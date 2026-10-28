@@ -7,3 +7,6 @@ When setting up DHCP make sure you assign it an IP and run this command on the M
 ```
 ip helper-address [ip of DHCP server]
 ```
+
+When setting up the DNS server after you've set it up you need to go back to the DHCP pools, and add the DNS server address to each of them
+this way the computers can detect the DNS server.
