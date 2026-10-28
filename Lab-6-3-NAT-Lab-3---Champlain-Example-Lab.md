@@ -1,0 +1,1 @@
+## Lab 6 3 NAT Lab 3   Champlain Example Lab Tips/Issues:
