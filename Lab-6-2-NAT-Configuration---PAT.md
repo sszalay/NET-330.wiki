@@ -1,0 +1,1 @@
+## Lab 6 2 NAT Configuration   PAT Tips/Issues:
